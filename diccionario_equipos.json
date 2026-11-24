@@ -862,7 +862,9 @@
       "Atlas Paillade": "Francia",
       "AS Cannes": "Francia",
       "Rumilly Vallières": "Francia",
-      "Saint-Étienne": "Francia"
+      "Saint-Étienne": "Francia",
+      "CS Puertollano": "Espana",
+      "Club Franciscain": "Francia"
     },
     "ligas_por_copa": {
       "Libertadores": [
@@ -1162,7 +1164,8 @@
     "coritibafcpr": "Coritiba",
     "gremiofbportoalegrensers": "Gremio",
     "crflamengorj": "Flamengo",
-    "caparanaensepr": "Athletico Paranaense"
+    "caparanaensepr": "Athletico Paranaense",
+    "palmeirassp": "Palmeiras"
   },
   "Chile": {
     "aitaliano": "Audax Italiano",
@@ -1227,7 +1230,8 @@
     "cucutadeportivofc": "Cúcuta Deportivo",
     "aguilasdoradasrionegro": "Águilas Doradas",
     "millonariosfc": "Millonarios",
-    "adpasto": "Deportivo Pasto"
+    "adpasto": "Deportivo Pasto",
+    "cdjuniorfc": "Atlético Junior"
   },
   "Ecuador": {
     "aucas": "Aucas",
@@ -1387,7 +1391,8 @@
     "ribadesella": "Ribadesella",
     "sportinghortaleza": "Sporting Hortaleza",
     "coruxofc": "Coruxo",
-    "utebofc": "Utebo"
+    "utebofc": "Utebo",
+    "cspuertollano": "CS Puertollano"
   },
   "Francia": {
     "ajauxerre": "AJ Auxerre",
@@ -1602,7 +1607,9 @@
     "atlaspaillade": "Atlas Paillade",
     "ascannes": "AS Cannes",
     "rumillyvallieres": "Rumilly Vallières",
-    "saintetienne": "Saint-Étienne"
+    "saintetienne": "Saint-Étienne",
+    "annecyfc": "Annecy",
+    "clubfranciscain": "Club Franciscain"
   },
   "Inglaterra": {
     "afcbournemouth": "AFC Bournemouth",
@@ -2094,7 +2101,8 @@
     "casanmiguel": "San Miguel",
     "caferrocarrilmidland": "Midland",
     "gimnasiaytirodesalta": "Gimnasia y Tiro (Salta)",
-    "caguemes": "Güemes"
+    "caguemes": "Güemes",
+    "cdmaipu": "Deportivo Maipú"
   },
   "Estados Unidos": {
     "atlantaunitedfc": "Atlanta United FC",
